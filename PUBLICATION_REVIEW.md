@@ -1,0 +1,15 @@
+# Publication review | Revised 23 December 2026
+
+Only the contents of this ZIP are intended for GitHub. The separate owner PDF contains the real addressing and topology and must stay private. Do not publish the transcript, original camera files, device exports, mail account information or raw configuration backups.
+
+## Confidentiality and integrity checks
+
+1. **Scope and completeness.** Compared current uploads to the previous source archives, extracted all supplied ZIPs, deduplicated overlapping switch captures and excluded earlier RADIUS/TACACS+/SNMP setup. Verified the 114 inline evidence references (86 screenshots, 12 Dell report pages, 16 new camera photos) against the exact image inventory. No nested ZIP was found in the supplied archives.
+2. **Text and address validation.** Scanned the README, evidence captions, examples and review for private network address patterns, account/email identifiers, hashes, key material and long hexadecimal identifiers. All IP literals are loopback or documentation-only RFC 5737 examples. Credential inputs are placeholders or protected-file references. Actual management jump commands and legacy negotiation parameters are omitted in this public edition.
+3. **Visual redaction.** Reused the already-reviewed, flattened switch/Grafana/Gmail screenshot crops; examined all 16 new camera images and the resulting cropped contact sheets. The laptop display is fully covered; camera crops keep physical ports, cables and indicators, rather than unrelated room details.
+4. **OCR pass 1.** Ran text recognition across all 114 final public image pixels (PSM 6) and screened the results for actual private addresses, email/login identifiers, MAC/serial/key/hash patterns, and credential-value indicators. No matching sensitive values found.
+5. **OCR pass 2.** Independently re-ran OCR on the same final 114 public files with a sparse-text segmentation mode (PSM 11); screened the same categories again. No matching sensitive values found. OCR is not an absolute guarantee of confidentiality.
+6. **Metadata and format validation.** All public images are fresh flattened PNGs; verified decodability and no ancillary metadata returned by the image decoder. No original photos, transcripts, raw PDFs, editable redactions or private owner PDF are included in this ZIP.
+7. **Final packaging and accuracy.** Checked image links, all expected evidence IDs, JSON parsing and the 16-panel template, allowed file types, relative archive-member paths and ZIP CRC integrity. The incident sequence separates physical recovery from an event-window alert reset; Cisco's resolved email is evidenced, Dell's physical-link resolved email was not captured. The reconstructed JSON was not live-import tested.
+
+These checks reduce risk; no automated image or secret scan can guarantee complete recognition. Before making a repository public, review the exact ZIP contents and confirm no unrelated private files are staged. Rotate any credential that was exposed elsewhere; cropping an image does not revoke a secret.
